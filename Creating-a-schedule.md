@@ -29,8 +29,7 @@ For `AC\_START`, the following data is required:
 `<Temperature>` is in degree Celsius.
 
 All `<Enable>` functions are 0 (not activated) or 1 (activated).
-
-### `UPDATE\_CYCLE`
+### `UPDATE\_CYCLE`
 For `UPDATE\_CYCLE`, the following data is required:
 
 `<Cycle\_Time>`

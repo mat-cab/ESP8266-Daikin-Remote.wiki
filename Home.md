@@ -10,3 +10,6 @@ You will find all necessary informations concerning the usage of this ESP8266 Da
 # Normal usage
 * [[Creating a schedule]]  
 Note that this is also valid for a modification of the schedule. It will be taken into account at the next `UPDATE_SCHEDULE` action.
+
+# Fine tuning
+* [[Tuning the scheduler]]

@@ -1,37 +1,38 @@
 # Schedule creation
 A schedule must be created so that the AC remote knows what and when to do it.
 The following actions are possible:
-  * AC\_START
-  * AC\_STOP
-  * SEND\_MEASURE
-  * UPDATE\_CYCLE
-  * UPDATE\_SCHEDULE
+  * `AC_START`
+  * `AC_STOP`
+  * `SEND_MEASURE`
+  * `UPDATE_CYCLE`
+  * `UPDATE_SCHEDULE`
 
 In the gist file for the schedule, the format is the following:
 
-`<ACTION\_TYPE>;<Execute\_on\_mondays?>;<Execute\_on\_tuesdays?>;<Execute\_on\_wednesdayss?>;<Execute\_on\_thursdays?>;<Execute\_on\_fridays?>;<Execute\_on\_saturdays?>;<Execute\_on\_sundays?>;<Hour>;<Minute>;<Second>;<Additional\_Data>`
+`<ACTION_TYPE>;<Execute_on_mondays?>;<Execute_on_tuesdays?>;<Execute_on_wednesdayss?>;<Execute_on_thursdays?>;<Execute_on_fridays?>;<Execute_on_saturdays?>;<Execute_on_sundays?>;<Hour>;<Minute>;<Second>;<Additional_Data>`
 
-Each `<Execute\_on\_day>` can be 0 (not executed on that day) or 1 (executed on that day).
+Each `<Execute_on_day>` can be `0` (not executed on that day) or `1` (executed on that day).
 
-## `<ADDITIONAL\_DATA>` Parameter
-The `<ADDITIONAL\_DATA>` depends on the action.
+## `<ADDITIONAL_DATA>` Parameter
+The `<ADDITIONAL_DATA>` depends on the action.
 
-### `AC\_STOP`, `SEND\_MEASURE` and `UPDATE\_SCHEDULE`
-For `AC\_STOP`, `SEND\_MEASURE` and `UPDATE\_SCHEDULE`, no additional data is required.
+### `AC_STOP`, `SEND_MEASURE` and `UPDATE_SCHEDULE`
+For `AC_STOP`, `SEND_MEASURE` and `UPDATE_SCHEDULE`, no additional data is required.
 
-### `AC\_START`
-For `AC\_START`, the following data is required:
+### `AC_START`
+For `AC_START`, the following data is required:
 
-`<AC\_MODE>;<Temperature>;<Fan\_Speed>;<Enable\_Swing\_LeftRight>;<Enable\_Swing\_UpDown>;<Enable\_Powerful>;<Enable\_Silent>;<Enable\_IntelligentEye>`
+`<AC_MODE>;<Temperature>;<Fan_Speed>;<Enable_Swing_LeftRight>;<Enable_Swing_UpDown>;<Enable_Powerful>;<Enable_Silent>;<Enable_IntelligentEye>`
 
-`<AC\_MODE>` is one of the following `HEAT`, `DRY`, `FAN`, `COOL`, `AUTO`.
+`<AC_MODE>` is one of the following `HEAT`, `DRY`, `FAN`, `COOL`, `AUTO`.
 
 `<Temperature>` is in degree Celsius.
 
 All `<Enable>` functions are 0 (not activated) or 1 (activated).
-### `UPDATE\_CYCLE`
-For `UPDATE\_CYCLE`, the following data is required:
+### `UPDATE_CYCLE`
+For `UPDATE_CYCLE`, the following data is required:
 
-`<Cycle\_Time>`
+`<Cycle_Time>`
 
-The `<Cycle\_Time>` is set in seconds.
+The `<Cycle_Time>` is set in seconds.
+A value of `0` should not be set (would deepsleep forever)

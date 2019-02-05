@@ -13,3 +13,4 @@ Note that this is also valid for a modification of the schedule. It will be take
 
 # Fine tuning
 * [[Tuning the scheduler]]
+* [[Tuning the debugger]]

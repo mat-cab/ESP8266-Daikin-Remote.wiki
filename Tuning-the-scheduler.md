@@ -10,3 +10,4 @@ This option is usefull if long cycles are used.
 For example, if using a 3600s, not setting this option would result in each action being executed between the scheduled time and the scheduled time + 3600s.  
 If not set, then only the cycles are executed.  
 Note that each measurements are still made when waking up for an action.
+Default : defined

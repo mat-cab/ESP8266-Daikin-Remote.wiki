@@ -1,3 +1,10 @@
 Welcome to the ESP8266-Daikin-Remote wiki!
 
-You can find informations about [[Creating a schedule]]
+You will find all necessary informations concerning the usage of this ESP8266 Daikin AC remote!
+
+# Setup
+* [[Setting up the custom variables]]
+
+# Normal usage
+* [[Creating a schedule]]  
+Note that this is also valid for a modification of the schedule. It will be taken into account at the next `UPDATE_SCHEDULE` action.

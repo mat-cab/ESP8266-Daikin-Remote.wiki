@@ -4,6 +4,8 @@ You will find all necessary informations concerning the usage of this ESP8266 Da
 
 # Setup
 * [[Setting up the custom variables]]
+* [[Uploading the binary]]
+* [[DIP Switch options]]
 
 # Normal usage
 * [[Creating a schedule]]  
